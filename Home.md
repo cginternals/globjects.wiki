@@ -31,3 +31,13 @@ program->addUniform(new glow::Uniform<glm::vec2>(glm::vec2(1.0, 2.0)));
 ```
 
 ### Ok, so how do I get started?
+
+```
+git clone https://github.com/hpicgs/glow.git
+cd glow
+mkdir build
+cd build
+cmake .. -DOPTION_BUILD_EXAMPLES=On
+make
+make install
+```

@@ -1,7 +1,7 @@
 ### What is GLOW?
 GLOW is an object wrapper library for OpenGL. The OpenGL API is very powerful, but it's a pain to use, so many functions, global state, and even though there are things like OpenGL objects, the API is not object-oriented at all.
 The goal of GLOW is to add a thin layer on top of OpenGL to simplify the usage of its APT in an object-oriented manner. However, the goal is not to add an abstraction layer that hides everything (e.g. like OSG does) and robs the user of control.
-All the OpenGL objects (e.g. textures, buffers, etc.) can be found as real objects in GLOW. Methods are usually named after their OpenGL function counterparts, and the parameters are the same. E.G. glMapBuffer becomes Buffer::map. Sometimes a convenience interface with less parameters is supported as well, but the raw OpenGL versions are always there.
+All the OpenGL objects (e.g. textures, buffers, etc.) can be found as real objects in GLOW. Methods are usually named after their OpenGL function counterparts, and the parameters are the same. E.g. glMapBuffer becomes Buffer::map. Sometimes a convenience interface with less parameters is supported as well, but the raw OpenGL versions are always there.
 GLOW does not try to restrict the power of OpenGL but tries to enhance the experience, by encapsulating the boring trivial tasks without trying to patronize you.
 It is also possible to intermix GLOW commands and direct OpenGL calls without any trouble.
 

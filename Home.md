@@ -41,3 +41,9 @@ cmake .. -DOPTION_BUILD_EXAMPLES=On
 make
 make install
 ```
+
+If you want to compile in debug mode, add the flag `-DCMAKE_BUILD_TYPE=Debug`.
+In debug mode, GLOW will check for GL errors after each OpenGL call and output a message to the console.
+If you want to know when exactly an error was triggered and where, add the option `-DOPTION_ERRORS_AS_EXCEPTION=On`, which will throw exceptions when an OpenGL error is encountered.
+This is particularly useful in connection with debuggers, where you will see a stack trace then.
+By default, GLOW disables exceptions completely for performance reasons.

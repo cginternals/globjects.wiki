@@ -4,3 +4,30 @@ The goal of GLOW is to add a thin layer on top of OpenGL to simplify the usage o
 All the OpenGL objects (e.g. textures, buffers, etc.) can be found as real objects in GLOW. Methods are usually named after their OpenGL function counterparts, and the parameters are the same. E.G. glMapBuffer becomes Buffer::map. Sometimes a convenience interface with less parameters is supported as well, but the raw OpenGL versions are always there.
 GLOW does not try to restrict the power of OpenGL but tries to enhance the experience, by encapsulating the boring trivial tasks without trying to patronize you.
 It is also possible to intermix GLOW commands and direct OpenGL calls without any trouble.
+
+### What does using GLOW look like?
+
+Let's have a quick look at some code snippets to get a feel of what GLOW does.
+
+```
+glow::Texture* texture = new glow::Texture(GL_TEXTURE_2D);
+texture->setParameter(GL_TEXTURE_MIN_FILTER, GL_LINEAR);
+texture->setParameter(GL_TEXTURE_MAG_FILTER, GL_LINEAR);
+
+unsigned char* data = ...
+texture->image2D(0, GL_RGBA8, 512, 512, 0, GL_RGBA, GL_UNSIGNED_BYTE, data);
+```
+
+```
+glow::Program* program = new glow::Program();
+
+program->attach(
+  glow::Shader::fromFile(GL_VERTEX_SHADER, "myshader.vert"), 
+  glow::Shader::fromFile(GL_FRAGMENT_SHADER, "myshader.frag")
+);
+
+program->addUniform(new glow::Uniform<glm::vec2>(glm::vec2(1.0, 2.0)));
+
+```
+
+### Ok, so how do I get started?

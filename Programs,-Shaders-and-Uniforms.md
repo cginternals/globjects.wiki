@@ -1,3 +1,0 @@
-### Programs
-### Shaders
-### Uniforms

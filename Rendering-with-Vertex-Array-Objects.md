@@ -3,7 +3,7 @@ The new way to render primitives in OpenGL is using Vertex Array Objects.
 Here is typical OpenGL code to create a simple program with simple shaders to build a screen aligned quad and render it.
 
 ```
-
+glCreateProgram();
 ```
 
 And now the GLOW variant of the above code.

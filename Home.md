@@ -54,16 +54,16 @@ By default, GLOW disables exceptions completely for performance reasons.
 GLOW covers several OpenGL features and some supportive features useful for debugging and evaluation. For an introduction check out the following pages.
 
 OpenGL features:
- * [Basic rendering with Vertex Array Objects](Rendering-with-Vertex-Array-Objects)
- * [Deeper into Programs, Shaders and Uniforms](Programs,-Shaders-and-Uniforms)
- * [Textures](Textures)
- * [Framebuffer Objects and Attachments](Framebuffer-Objects)
- * [Buffers](Buffers)
- * [Transform Feedback](Transform-Feedback)
- * [GPU Time Measurement](Query)
+ * [[Basic rendering with Vertex Array Objects|Rendering-with-Vertex-Array-Objects]]
+ * [[Deeper into Programs, Shaders and Uniforms|Programs,-Shaders-and-Uniforms]]
+ * [[Textures|Textures]]
+ * [[Framebuffer Objects and Attachments|Framebuffer-Objects]]
+ * [[Buffers|Buffers]]
+ * [[Transform Feedback|Transform-Feedback]]
+ * [[GPU Time Measurement|Query]]
 
 Supporting features:
- * [Context Creation](Context Creation)
- * [Logging](Logging)
- * [Error Handling](Error-Handling)
- * [Memory Consumption](Memory-Consumption)
+ * [[Context Creation|Context Creation]]
+ * [[Logging|Logging]]
+ * [[Error Handling|Error-Handling]]
+ * [[Memory Consumption|Memory-Consumption]]

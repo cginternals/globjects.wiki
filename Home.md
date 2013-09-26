@@ -1,6 +1,6 @@
 ### What is GLOW?
 GLOW is an object wrapper library for OpenGL. The OpenGL API is very powerful, but it's a pain to use, so many functions, global state, and even though there are things like OpenGL objects, the API is not object-oriented at all.
-The goal of GLOW is to add a thin layer on top of OpenGL to simplify the usage of its APT in an object-oriented manner. However, the goal is not to add an abstraction layer that hides everything (e.g. like OSG does) and robs the user of control.
+The goal of GLOW is to add a thin layer on top of OpenGL to simplify the usage of its API in an object-oriented manner. However, the goal is not to add an abstraction layer that hides everything (e.g. like OSG and Qt does) and robs the user of control.
 All the OpenGL objects (e.g. textures, buffers, etc.) can be found as real objects in GLOW. Methods are usually named after their OpenGL function counterparts, and the parameters are the same. E.g. glMapBuffer becomes Buffer::map. Sometimes a convenience interface with less parameters is supported as well, but the raw OpenGL versions are always there.
 GLOW does not try to restrict the power of OpenGL but tries to enhance the experience, by encapsulating the boring trivial tasks without trying to patronize you.
 It is also possible to intermix GLOW commands and direct OpenGL calls without any trouble.
@@ -26,22 +26,25 @@ program->attach(
   glow::Shader::fromFile(GL_FRAGMENT_SHADER, "myshader.frag")
 );
 
-program->addUniform(new glow::Uniform<glm::vec2>(glm::vec2(1.0, 2.0)));
+program->setUniform<glm::vec2>("extent", glm::vec2(1.0, 0.5)));
 ```
 ### How do I get started?
 
+GLOW uses the CMake build system which handles most of the platform dependent issues.
+The following bash snippet shows the GLOW setup under Linux.
+
 ```
-git clone https://github.com/hpicgs/glow.git
+git clone https://github.com/hpicgs/glow.git glow
 cd glow
 mkdir build
 cd build
-cmake .. -DOPTION_BUILD_EXAMPLES=On
+cmake ..
 make
 make install
 ```
 
 If you want to compile in debug mode, add the flag `-DCMAKE_BUILD_TYPE=Debug`.
-In debug mode, GLOW will check for GL errors after each OpenGL call and output a message to the console.
+If `NDEBUG` isn't defined during build, GLOW will check for GL errors after each OpenGL call and output a message to the console.
 If you want to know when exactly an error was triggered and where, add the option `-DOPTION_ERRORS_AS_EXCEPTION=On`, which will throw exceptions when an OpenGL error is encountered.
 This is particularly useful in connection with debuggers, where you will see a stack trace then.
 By default, GLOW disables exceptions completely for performance reasons.

@@ -48,3 +48,22 @@ If `NDEBUG` isn't defined during build, GLOW will check for GL errors after each
 If you want to know when exactly an error was triggered and where, add the option `-DOPTION_ERRORS_AS_EXCEPTION=On`, which will throw exceptions when an OpenGL error is encountered.
 This is particularly useful in connection with debuggers, where you will see a stack trace then.
 By default, GLOW disables exceptions completely for performance reasons.
+
+### Diving into GLOW
+
+GLOW covers several OpenGL features and some supportive features useful for debugging and evaluation. For an introduction check out the following pages.
+
+OpenGL features:
+ * Basic rendering with Vertex Array Objects
+ * Deeper into Programs, Shaders and Uniforms
+ * Framebuffer Objects and Attachments
+ * Textures
+ * Buffers
+ * Transform Feedback
+ * GPU time measurement
+
+Supporting features:
+ * Context creation
+ * Logging
+ * Error checking
+ * Memory consumption

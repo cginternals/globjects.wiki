@@ -54,9 +54,9 @@ glDeleteVertexArrays(1, &vaoId);
 And now the GLOW variant of the above code.
 
 ```
-glow::VertexArrayObject vao = new glow::VertexArrayObject();
-glow::Buffer cornerBuffer = new glow::Buffer(GL_ARRAY_BUFFER);
-glow::Program program = new glow::Program();
+glow::VertexArrayObject vao;
+glow::Buffer cornerBuffer(GL_ARRAY_BUFFER);
+glow::Program program;
 
 program.attach(
     glow::Shader::fromString(GL_VERTEX_SHADER, "..."),

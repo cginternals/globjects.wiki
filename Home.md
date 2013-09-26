@@ -58,12 +58,12 @@ OpenGL features:
  * [Deeper into Programs, Shaders and Uniforms](Programs,-Shaders-and-Uniforms)
  * [Textures](Textures)
  * [Framebuffer Objects and Attachments](Framebuffer-Objects)
- * Buffers
- * Transform Feedback
- * GPU time measurement
+ * [Buffers](Buffers)
+ * [Transform Feedback](Transform-Feedback)
+ * [GPU Time Measurement](Query)
 
 Supporting features:
- * Context creation
- * Logging
- * Error checking
- * Memory consumption
+ * [Context Creation](Context Creation)
+ * [Logging](Logging)
+ * [Error Handling](Error-Handling)
+ * [Memory Consumption](Memory-Consumption)

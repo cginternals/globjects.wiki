@@ -51,7 +51,7 @@ By default, GLOW disables exceptions completely for performance reasons.
 
 ### Diving into GLOW
 
-GLOW covers several OpenGL features and some supportive features useful for debugging and evaluation. For an introduction check out the following pages.
+GLOW covers several OpenGL features and some supportive features useful for debugging and evaluation. More complex graphics related features or abstraction layers on top of OpenGL can be found in GLOW Utils. For an introduction check out the following pages.
 
 OpenGL features:
  * [[Basic rendering with Vertex Array Objects|Rendering-with-Vertex-Array-Objects]]
@@ -67,3 +67,8 @@ Supporting features:
  * [[Logging|Logging]]
  * [[Error Handling|Error-Handling]]
  * [[Memory Consumption|Memory-Consumption]]
+
+GLOW Utils features:
+ * [[Screen Aligned Quad|Screen-Aligned-Quad]]
+ * [[Shader Source-Template|Source-Template]]
+ * [[Trackball Navigation|Trackball]]

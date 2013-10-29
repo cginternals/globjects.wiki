@@ -31,6 +31,22 @@ program->setUniform<glm::vec2>("extent", glm::vec2(1.0, 0.5)));
 ### How do I get started?
 
 GLOW uses the CMake build system which handles most of the platform dependent issues.
+
+#### Build Instructions for  Windows 8+
+
+Using batches, one can use the following configuration batch:
+
+```
+set GLEW_HOME=<path>
+set GLM_HOME=<path>
+set PATH=%GLEW_HOME%/bin;%PATH%;
+```
+
+And with that, configure and generate the project in CMake and open the solution/project in your the selected IDE. 
+Note, that the working directory for all examples is expected to be the project's root directory.
+
+#### Build Instructions for Linux
+
 The following bash snippet shows the GLOW setup under Linux.
 
 ```

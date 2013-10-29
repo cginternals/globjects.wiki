@@ -59,6 +59,8 @@ make
 make install
 ```
 
+#### Information on Configuration
+
 If you want to compile in debug mode, add the flag `-DCMAKE_BUILD_TYPE=Debug`.
 If `NDEBUG` isn't defined during build, GLOW will check for GL errors after each OpenGL call and output a message to the console.
 If you want to know when exactly an error was triggered and where, add the option `-DOPTION_ERRORS_AS_EXCEPTION=On`, which will throw exceptions when an OpenGL error is encountered.

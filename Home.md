@@ -71,6 +71,9 @@ By default, GLOW disables exceptions completely for performance reasons.
 
 GLOW covers several OpenGL features and some supportive features useful for debugging and evaluation. More complex graphics related features or abstraction layers on top of OpenGL can be found in GLOW Utils. For an introduction check out the following pages.
 
+Initialization:
+ * [[Initializing the function pointers used by GLOW|Initializing-Glow]]
+
 OpenGL features:
  * [[Basic rendering with Vertex Array Objects|Rendering-with-Vertex-Array-Objects]]
  * [[Deeper into Programs, Shaders and Uniforms|Programs,-Shaders-and-Uniforms]]

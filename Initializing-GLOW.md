@@ -3,7 +3,7 @@ The following code shows how to initialize the GLEW library. Before initializing
 
 Also remember that you need an active OpenGL context before calling any GLEW or GLOW functions. That can be achieved by a number of different libraries. GLOW provides context creation in the GLOWWINDOW module which wraps GLFW. Only call `glewInit` after you already have an active context.
 
-Sometimes `glewInit` can cause a `GL_INVALID_ENUM` error, which is safe to ignore ([http://www.opengl.org/wiki/OpenGL_Loading_Library](http://www.opengl.org/wiki/OpenGL_Loading_Library)). However, that error will remain on OpenGL's error stack and future error check's in GLOW will fail (and throw an exception, depending on how you compiled GLOW). Clearing the error stack before any subsequent GLOW calls avoids that. You can do this by either calling `glow::Error::clear()` once or by manually calling `glGetError()` until the stack is empty.
+Sometimes `glewInit` can cause a `GL_INVALID_ENUM` error, which is safe to ignore ([http://www.opengl.org/wiki/OpenGL_Loading_Library](http://www.opengl.org/wiki/OpenGL_Loading_Library)). However, that error will remain in OpenGL's error state and future error check's in GLOW will fail (and throw an exception, depending on how you compiled GLOW). Clearing the error before any subsequent GLOW calls avoids that. You can do this by either calling `glow::Error::clear()` or by manually calling `glGetError()`.
 
 ```
 #include <GL/glew.h>

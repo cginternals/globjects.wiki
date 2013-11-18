@@ -27,3 +27,23 @@ int main()
   return 0;
 }
 ```
+
+Because everyone needs this, we added a global `glow::init()` function to take care of initializing everything.
+
+```
+#include <glow/glow.h>
+
+int main()
+{
+  // create a context
+
+  if (!glow::init())
+  {
+    return 1;
+  }
+
+  // use GLOW safely ...
+
+  return 0;
+}
+```

@@ -84,6 +84,7 @@ OpenGL features:
  * [[GPU Time Measurement|Query]]
 
 Supporting features:
+ * [[Reference Counting (ref_ptr)|Ref-Pointers]]
  * [[Context Creation|Context Creation]]
  * [[Logging|Logging]]
  * [[Error Handling|Error-Handling]]

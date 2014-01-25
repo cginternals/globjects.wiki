@@ -32,13 +32,14 @@ program->setUniform<glm::vec2>("extent", glm::vec2(1.0, 0.5)));
 
 GLOW uses the CMake build system which handles most of the platform dependent issues.
 
-#### Build Instructions for  Windows 8+
+#### Build Instructions for  Windows 7+
 
 Using batches, one can use the following configuration batch:
 
 ```
 set GLEW_HOME=<path>
 set GLM_HOME=<path>
+set GLFW_LOCATION=<path>
 set PATH=%GLEW_HOME%/bin;%PATH%;
 ```
 

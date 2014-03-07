@@ -31,7 +31,7 @@ int main()
 Because everyone needs this, we added a global `glow::init()` function to take care of initializing everything.
 
 ```
-#include <glow/glow.h>
+#include <glow/global.h>
 
 int main()
 {

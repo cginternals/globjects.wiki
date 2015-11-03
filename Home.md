@@ -102,11 +102,3 @@ Supporting features:
  * [[Logging|Logging]]
  * [[Error Handling|Error-Handling]]
  * [[Memory Consumption|Memory-Consumption]]
-
-*globjects* Utils features:
- * [[Screen Aligned Quad|Screen-Aligned-Quad]]
- * [[Shader Source-Template|Source-Template]]
- * [[Trackball Navigation|Trackball]]
-
-*globjects* Window features:
- * [[Context creation and Window handling|glowwindow-introduction]]

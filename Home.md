@@ -82,7 +82,7 @@ By default, *globjects* disables exceptions completely for performance reasons.
 
 ### Diving into *globjects*
 
-*globjects* covers several OpenGL features and some supportive features useful for debugging and evaluation. More complex graphics related features or abstraction layers on top of OpenGL can be found in *gloperate*. For an introduction check out the following pages.
+*globjects* covers several OpenGL features and some supportive features useful for debugging and evaluation. More complex graphics related features or abstraction layers on top of OpenGL can be found in [gloperate](https://github.com/cginternals/gloperate). For an introduction check out the following pages.
 
 Initialization:
  * [[Initializing the function pointers used by *globjects*|Initializing-*globjects*]]

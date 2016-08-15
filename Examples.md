@@ -5,19 +5,14 @@ Brief overview of the following globjects examples:
 * [computeshader](#computeshader)
 * [programpipelines](#programpipelines)
 * [qt-example](#qt-example)
-* [todo](#todo)
-* [todo](#todo)
-* [todo](#todo)
-* [todo](#todo)
-* [todo](#todo)
-* [qt-example](#qt-example)
-* [qt-example](#qt-example)
-* [qt-example](#qt-example)
-* [qt-example](#qt-example)
-* [qt-example](#qt-example)
-* [qt-example](#)
+* [shaderincludes](#shaderincludes)
+* [sparse-texture](#sparse-texture)
+* [states](#states)
+* [tessellation](#tessellation)
+* [texture](#texture)
+* [transformfeedback](#transformfeedback)
+* [wikiexample](#wikiexample)
 
-## callbacks
+## commandlineoutput
 
-*callbacks* uses ```After``` and ```ParametersAndReturnValue``` callbacks for logging every function call while drawing the *compare* scene. The output is:
-```
+*commandlineoutput* ...

@@ -62,15 +62,11 @@ Test Logging of globjects objects:
 ## computeshader
 
 *computeshader* shows how compute shader can be loaded and used with *globjects*. The output is:
-
-[[examples/computeshader.jpg|alt=computeshader]] 
-[source image](examples/computeshader.png)
+[[examples/computeshader.jpg|alt=computeshader]] [source image](examples/computeshader.png)
 
 
 ## programpipelines
 
 *programpipelines* shows how program pipelines can be configured and used with *globjects*. The output is:
-
-[[examples/programpipelines.jpg|alt=programpipelines]] 
-[source image](examples/programpipelines.png)
+[[examples/programpipelines.jpg|alt=programpipelines]] [source image](examples/programpipelines.png)
 

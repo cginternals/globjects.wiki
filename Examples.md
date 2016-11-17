@@ -84,10 +84,10 @@ Test Logging of globjects objects:
 
 *shaderincludes* shows how *globjects* can provide a fallback mechanism for specific features of OpenGL.
 If a context supports shader includes, the native implementation of the OpenGL driver is used. If the context does not support shader includes, *globjects* fallback implementation is used, which correctly resolves all includes.
-Either way, if the include was successful, the output is:
+Either way, if the include can be resolved successfully, the output is:
 
 [[examples/shaderincludes.jpg|alt=shader-includes]] [source image](examples/shaderincludes.png)
 
-If the include did not resolve correctly, the output is:
+If the include cannot be resolved correctly, the output is:
 
 [[examples/shaderincludes-no-include.jpg|alt=shader-includes-not-working]] [source image](examples/shaderincludes-no-include.png)

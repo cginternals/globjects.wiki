@@ -106,3 +106,10 @@ If the include cannot be resolved correctly, the output is:
 *ssbo* shows how [shader storage buffer objects](https://www.opengl.org/wiki/Shader_Storage_Buffer_Object) can be setup and used with *globjects*. The output is:
 
 [[examples/ssbo.jpg|alt=ssbo]] [source image](examples/ssbo.png)
+
+
+## states
+
+*states* shows how OpenGL states can be persisted, set, and unset more conveniently using *globjects*. This is demonstrated for ```GL_POINT_SIZE``` and ```GL_RASTERIZER_DISCARD``` states. The output is:
+
+[[examples/states.jpg|alt=states]] [source image](examples/states.png)

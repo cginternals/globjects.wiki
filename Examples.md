@@ -101,7 +101,7 @@ If the include cannot be resolved correctly, the output is:
 [[examples/sparsetexture.jpg|alt=sparse-texture]] [source image](examples/sparsetexture.png)
 
 
-## ssbo (shader storage buffer objects)
+## ssbo
 
 *ssbo* shows how [shader storage buffer objects](https://www.opengl.org/wiki/Shader_Storage_Buffer_Object) can be setup and used with *globjects*. The output is:
 

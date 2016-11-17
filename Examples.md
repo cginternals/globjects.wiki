@@ -78,3 +78,16 @@ Test Logging of globjects objects:
 *qtexample* shows how the [Qt framework](https://www.qt.io/developers/) can be used in conjunction with *globjects* for rendering within a ```QWindow```. Note: ```OpenGLWindow``` was introduced in Qt 5.4. The example can be easily adjusted following the instructions on [http://doc.qt.io/](http://doc.qt.io/qt-5/qtgui-openglwindow-example.html).
 
 [[examples/qtexample.jpg|alt=qt-example]] [source image](examples/qtexample.png)
+
+
+## shaderincludes
+
+*shaderincludes* shows how *globjects* can provide a fallback mechanism for specific features of OpenGL.
+If a context supports shader includes, the native implementation of the OpenGL driver is used. If the context does not support shader includes, *globjects* fallback implementation is used, which correctly resolves all includes.
+Either way, if the include can be resolved successfully, the output is:
+
+[[examples/shaderincludes.jpg|alt=shader-includes]] [source image](examples/shaderincludes.png)
+
+If the include cannot be resolved correctly, the output is:
+
+[[examples/shaderincludes-no-include.jpg|alt=shader-includes-not-working]] [source image](examples/shaderincludes-no-include.png)

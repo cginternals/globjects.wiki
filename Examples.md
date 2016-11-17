@@ -63,12 +63,18 @@ Test Logging of globjects objects:
 
 *computeshader* shows how compute shader can be loaded and used with *globjects*. The output is:
 
-[[examples/computeshader.jpg|alt=computeshader]] [source image](examples/computeshader.png)
+[[examples/computeshader.jpg|alt=compute-shader]] [source image](examples/computeshader.png)
 
 
 ## programpipelines
 
 *programpipelines* shows how program pipelines can be configured and used with *globjects*. The output is:
 
-[[examples/programpipelines.jpg|alt=programpipelines]] [source image](examples/programpipelines.png)
+[[examples/programpipelines.jpg|alt=program-pipelines]] [source image](examples/programpipelines.png)
 
+
+## qtexample
+
+*qtexample* shows how the [Qt framework](https://www.qt.io/developers/) can be used in conjunction with *globjects* for rendering within a ```QWindow```. Note: ```OpenGLWindow``` was introduced in Qt 5.4. The example can be easily adjusted following the instructions on [http://doc.qt.io/](http://doc.qt.io/qt-5/qtgui-openglwindow-example.html).
+
+[[examples/qtexample.jpg|alt=qt-example]] [source image](examples/qtexample.png)

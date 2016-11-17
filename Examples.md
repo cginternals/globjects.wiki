@@ -7,6 +7,7 @@ Brief overview of the following globjects examples:
 * [qtexample](#qtexample)
 * [shaderincludes](#shaderincludes)
 * [sparsetexture](#sparsetexture)
+* [ssbo](#ssbo)
 * [states](#states)
 * [tessellation](#tessellation)
 * [texture](#texture)

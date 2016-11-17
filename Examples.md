@@ -113,3 +113,10 @@ If the include cannot be resolved correctly, the output is:
 *states* shows how OpenGL states can be persisted, set, and unset more conveniently using *globjects*. This is demonstrated for ```GL_POINT_SIZE``` and ```GL_RASTERIZER_DISCARD``` states. The output is:
 
 [[examples/states.jpg|alt=states]] [source image](examples/states.png)
+
+
+## tessellation
+
+*tessellation* shows an isocahedron (sphere) rendered in various resolutions using OpenGL tessellation with *globjects*. The output is:
+
+[[examples/tessellation.jpg|alt=states]] [source image](examples/tessellation.png)

@@ -91,3 +91,10 @@ Either way, if the include can be resolved successfully, the output is:
 If the include cannot be resolved correctly, the output is:
 
 [[examples/shaderincludes-no-include.jpg|alt=shader-includes-not-working]] [source image](examples/shaderincludes-no-include.png)
+
+
+## sparsetexture
+
+*sparsetexture* shows how to set up a [sparse texture](http://www.opengl.org/registry/specs/ARB/sparse_texture.txt) using *globjects* and then map/unmap pages using the ARB_sparse_texture extension. The output is:
+
+[[examples/sparsetexture.jpg|alt=sparse-texture]] [source image](examples/sparsetexture.png)

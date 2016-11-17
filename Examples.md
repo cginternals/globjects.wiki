@@ -128,4 +128,9 @@ If the include cannot be resolved correctly, the output is:
 [[examples/texture.jpg|alt=texture]] [source image](examples/texture.png)
 
 
+## transformfeedback
+
+*transformfeedback* shows how transform feedback can be setup using *globjects*. The output is:
+
+[[examples/transformfeedback.jpg|alt=transformfeedback]] [source image](examples/transformfeedback.png)
 

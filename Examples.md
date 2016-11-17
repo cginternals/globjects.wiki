@@ -72,3 +72,9 @@ Test Logging of globjects objects:
 
 [[examples/programpipelines.jpg|alt=programpipelines]] [source image](examples/programpipelines.png)
 
+
+## qtexample
+
+*qtexample* shows how the [Qt framework](https://www.qt.io/developers/) can be used in conjunction with *globjects* for rendering within a ```QWindow```. Note: ```OpenGLWindow``` was introduced in Qt 5.4. The example can be easily adjusted following the instructions on [http://doc.qt.io/](http://doc.qt.io/qt-5/qtgui-openglwindow-example.html).
+
+[[examples/programpipelines.jpg|alt=programpipelines]] [source image](examples/programpipelines.png)

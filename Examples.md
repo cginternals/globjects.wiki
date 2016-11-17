@@ -12,7 +12,6 @@ Brief overview of the following globjects examples:
 * [tessellation](#tessellation)
 * [texture](#texture)
 * [transformfeedback](#transformfeedback)
-* [wikiexample](#wikiexample)
 
 ## commandlineoutput
 
@@ -127,4 +126,6 @@ If the include cannot be resolved correctly, the output is:
 *texture* shows a simple texture using *globjects*. The output is:
 
 [[examples/texture.jpg|alt=texture]] [source image](examples/texture.png)
+
+
 

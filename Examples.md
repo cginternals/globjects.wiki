@@ -119,4 +119,12 @@ If the include cannot be resolved correctly, the output is:
 
 *tessellation* shows an isocahedron (sphere) rendered in various resolutions using OpenGL tessellation with *globjects*. The output is:
 
-[[examples/tessellation.jpg|alt=states]] [source image](examples/tessellation.png)
+[[examples/tessellation.jpg|alt=tessellation]] [source image](examples/tessellation.png)
+
+
+## texture
+
+*texture* shows a simple texture using *globjects*. The output is:
+
+[[examples/texture.jpg|alt=texture]] [source image](examples/texture.png)
+
